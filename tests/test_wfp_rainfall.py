@@ -84,3 +84,34 @@ class TestWFPRainfall:
                         join(fixtures_dir, "hdx_hapi_rainfall_global_1yr.csv"),
                         join(tempdir, "hdx_hapi_rainfall_global_1yr.csv"),
                     )
+
+    def test_pcode_mappings(self, configuration, input_dir):
+        with temp_dir("Test_wfp_rainfall_mappings") as tempdir:
+            with Download(user_agent="test") as downloader:
+                retriever = Retrieve(
+                    downloader=downloader,
+                    fallback_dir=tempdir,
+                    saved_dir=input_dir,
+                    temp_dir=tempdir,
+                    save=False,
+                    use_saved=True,
+                )
+                pipeline = Pipeline(
+                    configuration, retriever, tempdir, None, parse_date("2025-07-01")
+                )
+                pipeline.get_pcodes()
+
+        # MZ0112 is Mueda in the source but Metarica in the global p-codes
+        pcode = pipeline.map_pcode("MOZ", "MZ0112")
+        assert pipeline._admins[1].pcode_to_name[pcode] == "Mueda"
+        assert pipeline.map_pcode("MOZ", "MZ1112") == ""
+        assert pipeline.map_pcode("AFG", "AF01") == "AF01"
+
+        for countryiso3, mappings in configuration["pcode_mappings"].items():
+            pcodes = [pcode for pcode in mappings.values() if pcode]
+            assert len(pcodes) == len(set(pcodes))
+            for source_pcode, pcode in mappings.items():
+                if not pcode:
+                    continue
+                admin = pipeline._admins[0 if len(source_pcode) == 4 else 1]
+                assert admin.pcode_to_iso3[pcode] == countryiso3

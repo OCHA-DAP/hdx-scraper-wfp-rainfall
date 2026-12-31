@@ -30,5 +30,302 @@ headers:
   - warning
   - error
 
+# Source p-codes that are for other places in the global p-codes. There are no
+# source names to match on. Blank if the place is not in the global p-codes.
+pcode_mappings:
+  # From the COD before the 2023 regions, whose names are in the comments (from
+  # ACLED). ML1004 is all of the former Menaka cercle, not Tidermene as in ACLED: its
+  # pixels and those of ML0701 to ML0703 add up to ML07
+  MLI:
+    "ML01": "MLI.001"  # Kayes
+    "ML0101": "MLI.001.002"  # Bafoulabe
+    "ML0102": "MLI.011.002"  # Diema
+    "ML0103": "MLI.001.001"  # Kayes
+    "ML0104": "MLI.001.004"  # Kenieba
+    "ML0105": "MLI.012.001"  # Kita
+    "ML0106": "MLI.011.001"  # Nioro
+    "ML0107": "MLI.001.003"  # Yelimane
+    "ML02": "MLI.002"  # Koulikoro
+    "ML0201": "MLI.002.002"  # Banamba
+    "ML0202": "MLI.013.001"  # Dioila
+    "ML0203": "MLI.002.003"  # Kangaba
+    "ML0204": "MLI.002.004"  # Kati
+    "ML0205": "MLI.002.005"  # Kolokani
+    "ML0206": "MLI.002.001"  # Koulikoro
+    "ML0207": "MLI.014.001"  # Nara
+    "ML03": "MLI.003"  # Sikasso
+    "ML0301": "MLI.015.001"  # Bougouni
+    "ML0302": "MLI.003.002"  # Kadiolo
+    "ML0303": "MLI.015.003"  # Kolondieba
+    "ML0304": "MLI.016.001"  # Koutiala
+    "ML0305": "MLI.003.001"  # Sikasso
+    "ML0306": "MLI.015.002"  # Yanfolila
+    "ML0307": "MLI.016.002"  # Yorosso
+    "ML04": "MLI.004"  # Segou
+    "ML0401": "MLI.004.003"  # Baraoueli
+    "ML0402": "MLI.004.002"  # Bla
+    "ML0403": "MLI.004.005"  # Macina
+    "ML0404": "MLI.004.004"  # Niono
+    "ML0405": "MLI.017.001"  # San
+    "ML0406": "MLI.004.001"  # Segou
+    "ML0407": "MLI.017.002"  # Tominian
+    "ML05": "MLI.005"  # Mopti
+    "ML0501": "MLI.019.001"  # Bandiagara
+    "ML0502": "MLI.019.003"  # Bankass
+    "ML0503": "MLI.005.002"  # Djenne
+    "ML0504": "MLI.018.001"  # Douentza
+    "ML0505": "MLI.019.002"  # Koro
+    "ML0506": "MLI.005.001"  # Mopti
+    "ML0507": "MLI.005.003"  # Tenenkou
+    "ML0508": "MLI.005.004"  # Youwarou
+    "ML06": "MLI.006"  # Tombouctou
+    "ML0601": "MLI.006.003"  # Dire
+    "ML0602": "MLI.006.002"  # Goundam
+    "ML0603": "MLI.006.005"  # Gourma-Rharous
+    "ML0604": "MLI.006.004"  # Niafunke
+    "ML0605": "MLI.006.001"  # Tombouctou
+    "ML07": "MLI.007"  # Gao
+    "ML0701": "MLI.007.003"  # Ansongo
+    "ML0702": "MLI.007.002"  # Bourem
+    "ML0703": "MLI.007.001"  # Gao
+    "ML08": "MLI.008"  # Kidal
+    "ML0801": "MLI.008.002"  # Abeibara
+    "ML0802": "MLI.008.001"  # Kidal
+    "ML0803": "MLI.008.004"  # Tessalit
+    "ML0804": "MLI.008.003"  # Tin-Essako
+    "ML09": "MLI.020"  # Bamako
+    "ML0901": "MLI.020.001"  # Bamako
+    "ML1004": "MLI.010.001"  # Menaka
+  # From the 2019 COD, whose names are in the comments (from ACLED and HNO, which use
+  # the same p-codes)
+  MOZ:
+    "MZ01": "MOZ.002"  # Cabo Delgado
+    "MZ0101": "MOZ.002.002"  # Ancuabe
+    "MZ0102": "MOZ.002.003"  # Balama
+    "MZ0103": "MOZ.002.004"  # Chiure
+    "MZ0104": "MOZ.002.001"  # Pemba
+    "MZ0105": "MOZ.002.005"  # Ibo
+    "MZ0106": "MOZ.002.006"  # Macomia
+    "MZ0107": "MOZ.002.007"  # Mecufi
+    "MZ0108": "MOZ.002.008"  # Meluco
+    "MZ0109": "MOZ.002.016"  # Metuge
+    "MZ0110": "MOZ.002.009"  # Mocimboa da Praia
+    "MZ0111": "MOZ.002.010"  # Montepuez
+    "MZ0112": "MOZ.002.011"  # Mueda
+    "MZ0113": "MOZ.002.012"  # Muidumbe
+    "MZ0114": "MOZ.002.013"  # Namuno
+    "MZ0115": "MOZ.002.014"  # Nangade
+    "MZ0116": "MOZ.002.015"  # Palma
+    "MZ0118": "MOZ.002.017"  # Quissanga
+    "MZ02": "MOZ.009"  # Gaza
+    "MZ0201": "MOZ.009.002"  # Bilene
+    "MZ0202": "MOZ.009.003"  # Chibuto
+    "MZ0203": "MOZ.009.004"  # Chicualacuala
+    "MZ0204": "MOZ.009.005"  # Chigubo
+    "MZ0205": "MOZ.009.006"  # Chokwe
+    "MZ0206": "MOZ.009.013"  # Chongoene
+    "MZ0207": "MOZ.009.001"  # Xai-Xai
+    "MZ0208": "MOZ.009.007"  # Guija
+    "MZ0209": "MOZ.009.012"  # Limpopo
+    "MZ0210": "MOZ.009.008"  # Mabalane
+    "MZ0211": "MOZ.009.009"  # Mandlakaze
+    "MZ0212": "MOZ.009.014"  # Mapai
+    "MZ0213": "MOZ.009.010"  # Massangena
+    "MZ0214": "MOZ.009.011"  # Massingir
+    "MZ03": "MOZ.008"  # Inhambane
+    "MZ0301": "MOZ.008.001"  # Inhambane
+    "MZ0302": "MOZ.008.002"  # Funhalouro
+    "MZ0303": "MOZ.008.003"  # Govuro
+    "MZ0304": "MOZ.008.004"  # Homoine
+    "MZ0305": "MOZ.008.005"  # Inharrime
+    "MZ0306": "MOZ.008.006"  # Inhassoro
+    "MZ0307": "MOZ.008.007"  # Jangamo
+    "MZ0308": "MOZ.008.008"  # Mabote
+    "MZ0309": "MOZ.008.009"  # Massinga
+    "MZ0310": "MOZ.008.010"  # Maxixe
+    "MZ0311": "MOZ.008.011"  # Morrumbene
+    "MZ0312": "MOZ.008.012"  # Panda
+    "MZ0313": "MOZ.008.013"  # Vilankulo
+    "MZ0314": "MOZ.008.014"  # Zavala
+    "MZ04": "MOZ.006"  # Manica
+    "MZ0401": "MOZ.006.002"  # Barue
+    "MZ0402": "MOZ.006.001"  # Chimoio
+    "MZ0403": "MOZ.006.003"  # Gondola
+    "MZ0404": "MOZ.006.004"  # Guro
+    "MZ0405": "MOZ.006.011"  # Macate
+    "MZ0406": "MOZ.006.005"  # Machaze
+    "MZ0407": "MOZ.006.006"  # Macossa
+    "MZ0408": "MOZ.006.007"  # Manica
+    "MZ0409": "MOZ.006.008"  # Mossurize
+    "MZ0410": "MOZ.006.009"  # Sussundenga
+    "MZ0411": "MOZ.006.010"  # Tambara
+    "MZ0412": "MOZ.006.012"  # Vanduzi
+    "MZ05": "MOZ.010"  # Maputo
+    "MZ0501": "MOZ.010.002"  # Boane
+    "MZ0502": "MOZ.010.001"  # Cidade Da Matola
+    "MZ0503": "MOZ.010.003"  # Magude
+    "MZ0504": "MOZ.010.004"  # Manhica
+    "MZ0505": "MOZ.010.005"  # Marracuene
+    "MZ0506": "MOZ.010.006"  # Matutuine
+    "MZ0507": "MOZ.010.007"  # Moamba
+    "MZ0508": "MOZ.010.008"  # Namaacha
+    "MZ06": "MOZ.011"  # Maputo City
+    "MZ0601": ""  # Maputo
+    "MZ07": "MOZ.003"  # Nampula
+    "MZ0701": "MOZ.003.002"  # Angoche
+    "MZ0702": "MOZ.003.001"  # Nampula
+    "MZ0703": "MOZ.003.003"  # Erati
+    "MZ0704": "MOZ.003.004"  # Ilha De Mocambique
+    "MZ0705": "MOZ.003.005"  # Lalaua
+    "MZ0706": "MOZ.003.022"  # Larde
+    "MZ0707": "MOZ.003.023"  # Liupo
+    "MZ0708": "MOZ.003.006"  # Malema
+    "MZ0709": "MOZ.003.007"  # Meconta
+    "MZ0710": "MOZ.003.008"  # Mecuburi
+    "MZ0711": "MOZ.003.009"  # Memba
+    "MZ0712": "MOZ.003.010"  # Mogincual
+    "MZ0713": "MOZ.003.011"  # Mogovolas
+    "MZ0714": "MOZ.003.012"  # Moma
+    "MZ0715": "MOZ.003.013"  # Monapo
+    "MZ0716": "MOZ.003.014"  # Mossuril
+    "MZ0717": "MOZ.003.015"  # Muecate
+    "MZ0718": "MOZ.003.016"  # Murrupula
+    "MZ0719": "MOZ.003.017"  # Nacala
+    "MZ0720": "MOZ.003.018"  # Nacala-A-Velha
+    "MZ0721": "MOZ.003.019"  # Nacaroa
+    "MZ0722": "MOZ.003.020"  # Rapale
+    "MZ0723": "MOZ.003.021"  # Ribaue
+    "MZ08": "MOZ.001"  # Niassa
+    "MZ0801": "MOZ.001.004"  # Chimbonila
+    "MZ0802": "MOZ.001.001"  # Lichinga
+    "MZ0803": "MOZ.001.002"  # Cuamba
+    "MZ0806": "MOZ.001.003"  # Lago
+    "MZ0807": ""  # Lago Niassa
+    "MZ0808": "MOZ.001.005"  # Majune
+    "MZ0809": "MOZ.001.006"  # Mandimba
+    "MZ0810": "MOZ.001.007"  # Marrupa
+    "MZ0811": "MOZ.001.008"  # Maua
+    "MZ0812": "MOZ.001.009"  # Mavago
+    "MZ0813": "MOZ.001.010"  # Mecanhelas
+    "MZ0814": "MOZ.001.011"  # Mecula
+    "MZ0815": "MOZ.001.012"  # Metarica
+    "MZ0816": "MOZ.001.013"  # Muembe
+    "MZ0817": "MOZ.001.014"  # Ngauma
+    "MZ0818": "MOZ.001.015"  # Nipepe
+    "MZ0819": "MOZ.001.016"  # Sanga
+    "MZ09": "MOZ.007"  # Sofala
+    "MZ0901": "MOZ.007.002"  # Buzi
+    "MZ0902": "MOZ.007.003"  # Caia
+    "MZ0903": "MOZ.007.004"  # Chemba
+    "MZ0904": "MOZ.007.005"  # Cheringoma
+    "MZ0905": "MOZ.007.006"  # Chibabava
+    "MZ0906": "MOZ.007.001"  # Cidade Da Beira
+    "MZ0907": "MOZ.007.007"  # Dondo
+    "MZ0908": "MOZ.007.008"  # Gorongosa
+    "MZ0909": "MOZ.007.009"  # Machanga
+    "MZ0910": "MOZ.007.010"  # Maringue
+    "MZ0911": "MOZ.007.011"  # Marromeu
+    "MZ0912": "MOZ.007.012"  # Muanza
+    "MZ0913": "MOZ.007.013"  # Nhamatanda
+    "MZ10": "MOZ.005"  # Tete
+    "MZ1001": "MOZ.005.002"  # Angonia
+    "MZ1002": "MOZ.005.003"  # Cahora Bassa
+    "MZ1003": "MOZ.005.004"  # Changara
+    "MZ1004": "MOZ.005.005"  # Chifunde
+    "MZ1005": "MOZ.005.006"  # Chiuta
+    "MZ1006": "MOZ.005.001"  # Tete
+    "MZ1007": "MOZ.005.014"  # Doa
+    "MZ1008": "MOZ.005.007"  # Macanga
+    "MZ1009": "MOZ.005.008"  # Magoe
+    "MZ1010": "MOZ.005.015"  # Marara
+    "MZ1011": "MOZ.005.009"  # Maravia
+    "MZ1012": "MOZ.005.010"  # Moatize
+    "MZ1013": "MOZ.005.011"  # Mutarara
+    "MZ1014": "MOZ.005.012"  # Tsangano
+    "MZ1015": "MOZ.005.013"  # Zumbu
+    "MZ11": "MOZ.004"  # Zambezia
+    "MZ1101": "MOZ.004.002"  # Alto Molocue
+    "MZ1102": "MOZ.004.003"  # Chinde
+    "MZ1103": "MOZ.004.001"  # Quelimane
+    "MZ1104": "MOZ.004.018"  # Derre
+    "MZ1105": "MOZ.004.004"  # Gile
+    "MZ1106": "MOZ.004.005"  # Gurue
+    "MZ1107": "MOZ.004.006"  # Ile
+    "MZ1108": "MOZ.004.007"  # Inhassunge
+    "MZ1109": "MOZ.004.019"  # Luabo
+    "MZ1110": "MOZ.004.008"  # Lugela
+    "MZ1111": "MOZ.004.009"  # Maganja Da Costa
+    "MZ1112": ""  # Maquival
+    "MZ1113": "MOZ.004.010"  # Milange
+    "MZ1114": "MOZ.004.011"  # Mocuba
+    "MZ1115": "MOZ.004.020"  # Mocubela
+    "MZ1116": "MOZ.004.021"  # Molumbo
+    "MZ1117": "MOZ.004.012"  # Mopeia
+    "MZ1118": "MOZ.004.013"  # Morrumbala
+    "MZ1119": "MOZ.004.022"  # Mulevala
+    "MZ1120": "MOZ.004.014"  # Namacurra
+    "MZ1121": "MOZ.004.015"  # Namarroi
+    "MZ1122": "MOZ.004.016"  # Nicoadala
+    "MZ1123": "MOZ.004.017"  # Pebane
+
+# Units in the global p-codes whose boundaries differ clearly from those that the
+# source uses: at least 25% of the old unit is now in other units or at least 25% of
+# the current unit was in other units. P-codes are left blank for these. Units that
+# changed less or are not known to have changed keep their p-codes
+changed_pcodes:
+  CAF:
+    [
+      CAF.003, CAF.006.001, CAF.007, CAF.008, CAF.010.001, CAF.010.002, CAF.012.001,
+      CAF.016.001, CAF.019.001
+    ]
+  COD:
+    [
+      COD.002.001, COD.002.002, COD.004.001, COD.004.003, COD.005.007, COD.006.001,
+      COD.006.005, COD.008.001, COD.010.001, COD.011.001, COD.015.001, COD.015.007,
+      COD.015.008, COD.016.006, COD.017.001, COD.019.001, COD.022.002, COD.023.005,
+      COD.024.001, COD.024.002, COD.024.005, COD.024.006, COD.025.001
+    ]
+  ETH:
+    [
+      ETH.001, ETH.001.004, ETH.001.005, ETH.002.003, ETH.003.007, ETH.004.014,
+      ETH.008.009, ETH.014.003
+    ]
+  MDG:
+    [
+      MDG.012, MDG.020.003
+    ]
+  MLI:
+    [
+      MLI.001, MLI.001.001, MLI.001.002, MLI.002, MLI.002.001, MLI.002.004, MLI.003,
+      MLI.003.001, MLI.003.002, MLI.004.001, MLI.004.002, MLI.004.004, MLI.005,
+      MLI.005.001, MLI.005.003, MLI.006, MLI.006.001, MLI.006.002, MLI.006.003,
+      MLI.006.004, MLI.006.005, MLI.007.001, MLI.007.002, MLI.007.003, MLI.008.001,
+      MLI.008.003, MLI.008.004, MLI.010.001, MLI.011.001, MLI.011.002, MLI.012.001,
+      MLI.013.001, MLI.014.001, MLI.015.001, MLI.015.003, MLI.016.001, MLI.016.002,
+      MLI.017.001, MLI.017.002, MLI.018.001, MLI.019.001, MLI.019.003, MLI.020,
+      MLI.020.001
+    ]
+  MOZ:
+    [
+      MOZ.001.001, MOZ.001.004, MOZ.002.005, MOZ.002.007, MOZ.003.001, MOZ.003.017,
+      MOZ.003.020, MOZ.004.001, MOZ.004.007, MOZ.004.009, MOZ.005.001, MOZ.005.003,
+      MOZ.005.004, MOZ.006.001, MOZ.009.001, MOZ.009.004, MOZ.009.012, MOZ.009.014
+    ]
+  MRT:
+    [
+      MRT.015
+    ]
+  PRY:
+    [
+      PRY.002.001, PRY.002.003, PRY.003.013, PRY.003.014, PRY.010.008, PRY.014.001,
+      PRY.015.001, PRY.015.003, PRY.016.006, PRY.017.001
+    ]
+# Changed admin 2s of which at least 25% is now in another admin 1, so the admin 1
+# p-code is also left blank
+changed_pcodes_other_admin1:
+  [
+    ETH.001.004, MLI.004.002, MLI.005.003, MLI.006.001
+  ]
+
 tags:
   - "climate-weather"

@@ -19,6 +19,8 @@ from hdx.utilities.downloader import DownloadError
 from hdx.utilities.retriever import Retrieve
 from kalendar import Dekad
 
+from hdx.scraper.wfp_rainfall.changed_pcodes import blank_changed_pcodes
+
 logger = logging.getLogger(__name__)
 
 
@@ -76,6 +78,19 @@ class Pipeline:
             admin.setup_from_url()
             admin.load_pcode_formats()
             self._admins.append(admin)
+
+    def map_pcode(self, countryiso3: str, pcode: str) -> str:
+        """Map a source p-code that is for another place in the global p-codes
+
+        Args:
+            countryiso3: Country ISO3 code
+            pcode: Source p-code
+
+        Returns:
+            Mapped p-code ("" if not in the global p-codes) or the source p-code
+        """
+        mappings = self._configuration["pcode_mappings"].get(countryiso3, {})
+        return mappings.get(pcode, pcode)
 
     def download_data(self, countryiso3s: list | None = None) -> None:
         self.get_pcodes()
@@ -135,7 +150,7 @@ class Pipeline:
                     if days_ago > 365 and admin_level > 1:
                         continue
 
-                    pcode = row[pcode_header]
+                    pcode = self.map_pcode(countryiso3, row[pcode_header])
                     if admin_level == 1:
                         provider_names = ["Not provided", ""]
                         provider_codes = [str(row[wfp_id_header]), ""]
@@ -162,6 +177,13 @@ class Pipeline:
                         except IndexError:
                             warnings = [f"Pcode unknown {adm_codes[1]}"]
                             adm_codes = ["", ""]
+                        blank_changed_pcodes(
+                            self._configuration,
+                            countryiso3,
+                            admin_level,
+                            adm_codes,
+                            adm_names,
+                        )
                         pcode_lookup[pcode] = (adm_codes, adm_names, warnings)
                     for warning in warnings:
                         self._error_handler.add_message(
